@@ -18,6 +18,7 @@ out - whoever owns that module can wire it up properly (onto the same
 """
 from src.entities.base import Base  # noqa: F401
 from src.entities.user import User  # noqa: F401
+from src.entities.folder import Folder  # noqa: F401
 from src.entities.file import File  # noqa: F401
 from src.entities.shared_link import SharedLink  # noqa: F401
 from src.entities.access_log import AccessLog  # noqa: F401
@@ -26,6 +27,7 @@ from src.entities.notification import Notification  # noqa: F401
 __all__ = [
     "Base",
     "User",
+    "Folder",
     "File",
     "SharedLink",
     "AccessLog",

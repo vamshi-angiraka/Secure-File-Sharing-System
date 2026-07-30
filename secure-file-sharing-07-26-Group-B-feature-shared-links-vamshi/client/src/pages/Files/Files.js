@@ -1,9 +1,7 @@
+import MyFilesPage from "../../features/myFiles/MyFilesPage";
+
 function Files() {
-  return (
-    <div className="text-white text-3xl font-bold">
-      Files
-    </div>
-  );
+  return <MyFilesPage />;
 }
 
 export default Files;

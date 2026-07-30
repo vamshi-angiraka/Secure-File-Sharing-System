@@ -26,4 +26,5 @@ class User(Base):
 
     files = relationship("File", back_populates="owner", cascade="all, delete-orphan")
     shared_links = relationship("SharedLink", back_populates="owner", cascade="all, delete-orphan")
+    folders = relationship("Folder", back_populates="owner", cascade="all, delete-orphan")
 
